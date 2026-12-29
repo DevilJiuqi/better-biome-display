@@ -1,0 +1,13 @@
+pluginManagement {
+    repositories {
+        // 国内可直接访问的 NeoForge 镜像（替代 maven.neoforged.net，该域名在国内被阻断）
+        maven {
+            name = 'NeoForgeCDN'
+            url = 'https://neoforged.forgecdn.net/releases/'
+        }
+        gradlePluginPortal()
+        mavenCentral()
+    }
+}
+
+rootProject.name = 'neoforge-1.21.11'

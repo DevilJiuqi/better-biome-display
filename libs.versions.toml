@@ -1,0 +1,18 @@
+[versions]
+loom120 = "1.7-SNAPSHOT"
+loom121 = "1.15-SNAPSHOT"
+mc1201 = "1.20.1"
+mc1211 = "1.21.1"
+mc12111 = "1.21.11"
+loader120 = "0.16.11"
+loader1211 = "0.16.11"
+loader12111 = "0.18.4"
+fapi1201 = "0.92.11+1.20.1"
+fapi1211 = "0.115.4+1.21.1"
+fapi12111 = "0.141.3+1.21.11"
+modmenu1201 = "7.2.2"
+modmenu1211 = "11.0.1"
+modmenu12111 = "12.0.1"
+
+[libraries]
+gson = { group = "com.google.code.gson", name = "gson", version = "2.10.1" }

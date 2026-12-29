@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "F": "minecraft:flint_and_steel",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    " F ",
+    " S ",
+    " S "
+  ],
+  "result": {
+    "count": 1,
+    "id": "better-biome-display-domain:domain_wand"
+  }
+}

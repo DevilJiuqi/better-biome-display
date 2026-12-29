@@ -1,0 +1,10 @@
+allprojects {
+    repositories.all { repo ->
+        if (repo instanceof org.gradle.api.artifacts.repositories.MavenArtifactRepository) {
+            def u = repo.url.toString()
+            if (u.startsWith('https://maven.neoforged.net/')) {
+                repo.url = uri(u.replace('https://maven.neoforged.net/', 'https://neoforged.forgecdn.net/'))
+            }
+        }
+    }
+}

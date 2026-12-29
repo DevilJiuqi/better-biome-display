@@ -1,0 +1,80 @@
+plugins {
+    id 'fabric-loom' version '1.15-SNAPSHOT'
+    id 'maven-publish'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = "${project.archives_base_name}-fabric-1.20.1"
+}
+
+repositories {
+    maven {
+        name = "Modrinth"
+        url = "https://api.modrinth.com/maven"
+        content {
+            includeGroup "maven.modrinth"
+        }
+    }
+}
+
+dependencies {
+    // 依赖 :common 模块
+    implementation project(':common')
+
+    // MC + Yarn + Fabric
+    minecraft "com.mojang:minecraft:${libs.versions.mc1201.get()}"
+    mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${libs.versions.loader120.get()}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${libs.versions.fapi1201.get()}"
+    modImplementation "maven.modrinth:modmenu:${libs.versions.modmenu1201.get()}"
+}
+
+// 引用共享源码目录（1.20.1 和 1.21.1 共同代码）
+sourceSets {
+    main {
+        java {
+            // :common 的纯 Java 类（FontChar/DataTypes/FolderOpener）编译进本 mod jar，
+            // 避免运行时 NoClassDefFoundError
+            srcDir '../common/src/main/java'
+            srcDir '../shared/fabric-1.20.x-1.21.1-common/src/main/java'
+            srcDir 'src/main/java'
+        }
+        resources {
+            srcDir '../shared/fabric-1.20.x-1.21.1-common/src/main/resources'
+            srcDir 'src/main/resources'
+        }
+    }
+}
+
+processResources {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    inputs.property "version", project.version
+    filesMatching("fabric.mod.json") {
+        expand "version": inputs.properties.version
+    }
+}
+
+loom {
+    accessWidenerPath = file("src/main/resources/darksoulsstylepatch.classtweaker")
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.release = 17
+}
+
+java {
+    withSourcesJar()
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+tasks.named('sourcesJar', Jar) {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
+
+jar {
+    from(rootProject.file("LICENSE"))
+}

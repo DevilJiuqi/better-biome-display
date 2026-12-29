@@ -1,0 +1,126 @@
+plugins {
+    id 'fabric-loom' version '1.15-SNAPSHOT'
+    id 'maven-publish'
+}
+
+loom {
+    // 官方服务端适配方案：把源码分成两份
+    //   src/main/java   → 服务端（专用服务器会加载）
+    //   src/client/java → 客户端（专用服务器完全不加载）
+    // 这样 main 里一旦引用 client 的类，**编译期就报错**，不会拖到运行时才崩
+    splitEnvironmentSourceSets()
+
+    mods {
+        // 名字必须与 fabric.mod.json 的 "id" 完全一致
+        "better-biome-display-domain" {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.client
+        }
+    }
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = "${project.archives_base_name}-fabric-1.21.11-domain"
+}
+
+repositories {
+    maven {
+        name = "Modrinth"
+        url = "https://api.modrinth.com/maven"
+        content {
+            includeGroup "maven.modrinth"
+        }
+    }
+}
+
+configurations {
+    // 自带 LWJGL（只给专用服务器用）：这些文件**只作为普通资源**打进 jar 的 bbd-libs/，
+    // 不参与编译、也不进入 mod 的依赖图（Fabric 不会把它当 jar-in-jar 加载）。
+    // 客户端拿到后也从不解压、从不加载，因此不会和 Minecraft 自带的 LWJGL 出现两份同名类。
+    bbdLibs {
+        canBeConsumed = false
+        canBeResolved = true
+        transitive = false
+    }
+}
+
+dependencies {
+    // 依赖 :common 模块
+    implementation project(':common')
+
+    // MC + Yarn + Fabric
+    minecraft "com.mojang:minecraft:${libs.versions.mc12111.get()}"
+    mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${libs.versions.loader12111.get()}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${libs.versions.fapi12111.get()}"
+    modImplementation "maven.modrinth:modmenu:${libs.versions.modmenu12111.get()}"
+
+    // 服务端自带的光栅化依赖（版本必须与客户端 Minecraft 自带的一致，画出来才逐像素相同）
+    bbdLibs "org.lwjgl:lwjgl:3.3.3"
+    bbdLibs "org.lwjgl:lwjgl-stb:3.3.3"
+    bbdLibs "org.lwjgl:lwjgl:3.3.3:natives-windows"
+    bbdLibs "org.lwjgl:lwjgl-stb:3.3.3:natives-windows"
+}
+
+// :common 的纯 Java 类（FontChar/DataTypes/FolderOpener）编译进本 mod jar，
+// 避免运行时 NoClassDefFoundError
+sourceSets {
+    main {
+        java {
+            srcDir '../common/src/main/java'
+        }
+    }
+}
+
+processResources {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    inputs.property "version", project.version
+    filesMatching("fabric.mod.json") {
+        expand "version": inputs.properties.version
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.release = 21
+}
+
+java {
+    // 1.21.11 需要 Java 21，覆盖根 build.gradle 中的默认 Java 17 toolchain
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+    withSourcesJar()
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+tasks.named('sourcesJar', Jar) {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
+
+// 光栅化源码单独打一个小包（只在服务端的隔离类加载器里用）。
+// 源码仍只有一份（main 里的 DomainNameTexture + StbTextCommon），这里只是把**编译产物**再打一份进去。
+def rasterizerJar = tasks.register('rasterizerJar', Jar) {
+    archiveFileName = 'bbd-rasterizer.jar'
+    destinationDirectory = layout.buildDirectory.dir('bbd-libs')
+    from(sourceSets.main.output) {
+        include 'com/example/darksoulsstylepatch/domain/util/DomainNameTexture*.class'
+        include 'com/example/darksoulsstylepatch/domain/util/StbTextCommon*.class'
+    }
+}
+
+jar {
+    dependsOn rasterizerJar
+    // 普通资源：Client 不会加载，专用服务器开服时解压到 <服务端目录>/better-biome-display/libs/
+    from(configurations.bbdLibs) {
+        into 'bbd-libs'
+    }
+    from(rasterizerJar) {
+        into 'bbd-libs'
+    }
+    from(rootProject.file("LICENSE"))
+    from(rootProject.file("THIRD_PARTY_NOTICES.txt"))
+}

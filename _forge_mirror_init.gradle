@@ -1,0 +1,18 @@
+def rewrite = { repo ->
+    if (repo instanceof org.gradle.api.artifacts.repositories.MavenArtifactRepository) {
+        def u = repo.url.toString()
+        if (u.startsWith('https://maven.minecraftforge.net/')) {
+            repo.url = uri(u.replace('https://maven.minecraftforge.net/', 'https://unicom.mirrors.ustc.edu.cn/bmclapi/'))
+        }
+    }
+}
+
+settingsEvaluated { settings ->
+    settings.pluginManagement.repositories.all(rewrite)
+    settings.dependencyResolutionManagement.repositories.all(rewrite)
+}
+
+allprojects {
+    buildscript.repositories.all(rewrite)
+    repositories.all(rewrite)
+}

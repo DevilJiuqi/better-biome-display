@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "better-biome-display",
+	"version": "${version}",
+	"name": "更好的自定义群系显示",
+	"description": "灵感源自《黑暗之魂》的切换区域设计",
+	"authors": ["DevilJiuqi"],
+	"license": "PolyForm Noncommercial License 1.0.0",
+	"icon": "assets/better-biome-display/icon.png",
+	"environment": "*",
+	"accessWidener": "darksoulsstylepatch.classtweaker",
+	"entrypoints": {
+		"main": [
+			"com.example.darksoulsstylepatch.Darksoulsstylepatch"
+		],
+		"client": [
+			"com.example.darksoulsstylepatch.client.DspClientMod"
+		],
+		"modmenu": [
+			"com.example.darksoulsstylepatch.client.ModMenuIntegration"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": ">=1.21.1- <1.21.2",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

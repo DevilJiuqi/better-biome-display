@@ -1,0 +1,97 @@
+{
+  "mod.better_biome_display.displayName": "Better Biome Display",
+  "mod.better_biome_display.description": "Inspired by the region-switching design of Dark Souls, it lets you customize the display of biome/dimension info and play custom sound/background effects.",
+
+  "key.better-biome-display.open_settings": "Open Biome Display Settings",
+
+  "better-biome-display.module.biome": "Font",
+  "better-biome-display.module.background": "Background",
+  "better-biome-display.module.sound": "Sound",
+  "better-biome-display.unknown_biome": "Unknown Biome",
+  "better-biome-display.unknown_dimension": "Unknown Dimension",
+  "better-biome-display.dimension.overworld": "Overworld",
+  "better-biome-display.dimension.the_nether": "The Nether",
+  "better-biome-display.dimension.the_end": "The End",
+
+  "better-biome-display.title.biome": "Font Display Settings",
+  "better-biome-display.title.background": "Background Display Settings",
+  "better-biome-display.title.sound": "Sound Display Settings",
+
+  "better-biome-display.button.add": "Add",
+  "better-biome-display.button.delete": "Delete",
+  "better-biome-display.button.cancel": "Cancel",
+  "better-biome-display.button.confirm": "Confirm",
+  "better-biome-display.hide_hud": "Hide HUD",
+  "better-biome-display.show_hud": "Show HUD",
+  "better-biome-display.preview_animation": "Preview Animation",
+  "better-biome-display.preview_sound": "Preview Sound & Animation",
+  "better-biome-display.on": "On",
+  "better-biome-display.off": "Off",
+  "better-biome-display.yes": "Yes",
+  "better-biome-display.no": "No",
+
+  "better-biome-display.pos.x": "X Axis: %s",
+  "better-biome-display.pos.y": "Y Axis: %s",
+  "better-biome-display.display_delay": "Display Delay: %s sec",
+  "better-biome-display.display_cooldown": "Cooldown: %s sec",
+  "better-biome-display.volume": "Volume: %s%%",
+  "better-biome-display.sound_delay": "Sound Delay: %s sec",
+  "better-biome-display.sound_cooldown": "Sound Cooldown:",
+  "better-biome-display.font_size": "Font Size:",
+  "better-biome-display.font_resolution": "Font Resolution: %s",
+  "better-biome-display.shadow_toggle": "Shadow Toggle: %s",
+  "better-biome-display.soft_shadow": "Soft Shadow: %s",
+  "better-biome-display.shadow_x": "Shadow X: %s",
+  "better-biome-display.shadow_y": "Shadow Y: %s",
+  "better-biome-display.outline_width": "Outline Width: %s px",
+
+  "better-biome-display.stage.fadein": "Fade In",
+  "better-biome-display.stage.stay": "Display",
+  "better-biome-display.stage.fadeout": "Fade Out",
+
+  "better-biome-display.align.left": "Left",
+  "better-biome-display.align.center": "Center",
+  "better-biome-display.align.right": "Right",
+
+  "better-biome-display.f1_hide": "F1 Hide",
+  "better-biome-display.f1_show": "F1 Show",
+
+  "better-biome-display.preset": "Preset:",
+  "better-biome-display.select_preset": "Select Preset",
+  "better-biome-display.open_folder": "Open Folder",
+  "better-biome-display.save_preset": "Save Preset",
+  "better-biome-display.export_preset": "Export Preset",
+  "better-biome-display.import_preset": "Import Preset",
+  "better-biome-display.overwrite_preset": "Overwrite Preset",
+  "better-biome-display.sound": "Sound:",
+  "better-biome-display.local_font_too_large": "Cannot use font %s: file size %s MB exceeds the local limit %s MB; falling back to the default font (adjust maxLocalFileMb in config/better-biome-display/client-limits.json)",
+  "better-biome-display.local_sound_too_large": "Cannot use sound %s: file size %s MB exceeds the local limit %s MB; it will not play (adjust maxLocalFileMb in config/better-biome-display/client-limits.json)",
+  "better-biome-display.local_image_too_large": "Cannot use image %s: file size %s MB exceeds the local limit %s MB; it will not be displayed (adjust maxLocalImageMb in config/better-biome-display/client-limits.json)",
+  "better-biome-display.local_image_too_many_pixels": "Cannot use image %s: resolution %sx%s (%s pixels) exceeds the local limit of %s pixels; it will not be displayed (adjust maxLocalImagePixels in config/better-biome-display/client-limits.json)",
+
+  "better-biome-display.help.sound": "=== Sound Module Help ===\n\n[Sound Cooldown]\nRange: 0 ~ 18000 (1 unit = 0.1 sec)\nValues outside the range are clamped automatically.\n★ Cooldown starts after the sound finishes playing.\n\n[Custom Sound]\nSupported format: OGG only.\n\n[Preview Sound & Animation]\nPlays the preview animation using the currently selected sound.",
+
+  "better-biome-display.help.biome": "=== Font Module Help ===\n\n[Cooldown Toggle]\nOff: Enable queue debounce. When the biome changes rapidly,\n    only the first two biomes are shown until you stay in one\n    biome for over three seconds, then the final biome appears.\nOn: Disable queue debounce. While the display cooldown is active,\n    the display animation will not play.\n★ Cooldown starts after the animation finishes.\n\n[Font Size]\nRange: 0 ~ 1000\nValues outside the range are clamped automatically.\n\n[Font Resolution]\nAffects the rendering sharpness of custom fonts.\nHigher values are sharper but cost more performance.\nThe default font (Unifont) is not affected.\n\n[Outline Width]\nAdds an outline effect to text.\n★ The default font (Unifont) does not support outlines.\nOnly custom fonts support this feature.\n\n[F1 Hide/Show]\nHide: When pressing F1 to hide the HUD, this mod's HUD hides too.\nShow: When pressing F1 to hide the HUD, this mod's HUD stays visible.\n\n[Custom Font]\nSupported formats: TTF, OTF\n\n[Three-Stage Switching]\nClick the Fade In / Display / Fade Out buttons to switch the preview HUD stage.\nThe preview HUD changes to the current stage's effect,\nmaking it easy to adjust each stage's parameters.\n\n[Preview Animation]\nPlays a full HUD display animation preview\nso you can see parameter adjustments in real time.\n\n[Persistent Display]\nWhen the opacity of all three stages (Fade In / Display / Fade Out)\nis set to 100%, the HUD stays on screen permanently\nand no three-stage animation plays.\nBiome/dimension changes only update the text content.\n★ When the biome is persistent, the biome sound never plays.\n★ When the dimension is persistent, the dimension sound plays once per change.",
+
+  "better-biome-display.help.module": "=== Parameter Switch Help ===\n\n[Biome]\nAffects the display parameters of all biomes.\nTriggers the display animation when the biome changes.\n\n[Overall Dimension]\nAffects all non-custom dimensions.\nTriggers the display animation when the dimension changes.\n\n[Custom Dimension]\n★ Marked dimensions are customized.\nSet the display parameters for that dimension independently.\nDoes not affect other dimensions or the overall dimension settings.\n\n[Add/Delete Buttons]\nAdd: Create an independent config for the selected dimension.\nDelete: Remove the custom config and revert to the overall dimension parameters.\n\n[Switch Rules]\nBiome and dimension parameters are fully independent.\nChanging biome parameters does not affect dimensions.\nChanging the overall dimension does not affect custom dimensions.",
+
+  "better-biome-display.help.preset": "=== Preset System Help ===\n\n[Preset Management]\nSelect Preset: Load a saved configuration.\nSave Preset: Save the current parameters as a new preset.\n           The folder opens automatically after saving.\nOverwrite Preset: Overwrite the selected preset with current parameters.\n           Select a preset and modify parameters before overwriting.\nOpen Folder: Open the folder containing preset files.\n★ To rename a preset, rename the file in the folder directly.\n\n[Export Preset]\nExport the current config as a ZIP archive.\nIncludes all parameters and custom resources.\nThe folder opens automatically after exporting.\n\n[Import Preset]\n1. Click the Import Preset button.\n2. If no ZIP file is found, the folder opens automatically.\n3. Place the ZIP file in the folder, then click\n   the Import Preset button again to start importing.\n4. At most 5 presets can be imported at once.\n5. If there are more than 5, click the Import Preset button\n   again after a successful import to continue.\n6. The ZIP file is deleted automatically after a successful import.\n7. Duplicate images or sounds are renamed automatically,\n   and their references in the preset file are updated.\n\n[Hash Deduplication]\nImporting automatically detects files with identical content.\nEven if file names differ, only one copy is kept.\nLater imports reference the already-kept file.\nThe first imported file name is kept.\n\n[Tip]\nDuplicate font files are not copied again; they are skipped directly.",
+
+  "better-biome-display.option.biome": "Biome",
+  "better-biome-display.option.overall_dimension": "Overall Dimension",
+  "better-biome-display.opacity": "Opacity: %s%%",
+  "better-biome-display.image": "Image:",
+  "better-biome-display.font": "Font:",
+  "better-biome-display.stage.time": "Stage Time: %s sec",
+  "better-biome-display.stage.duration": "Duration: %s sec",
+  "better-biome-display.stage.offset_x": "Stage X Offset: %s",
+  "better-biome-display.stage.offset_y": "Stage Y Offset: %s",
+  "better-biome-display.stage.scale_x": "Stage X Scale: %s%%",
+  "better-biome-display.stage.scale_y": "Stage Y Scale: %s%%",
+  "better-biome-display.color.red": "Red: %s",
+  "better-biome-display.color.green": "Green: %s",
+  "better-biome-display.color.blue": "Blue: %s",
+  "better-biome-display.help.background": "=== Background Module Help ===\n\n[Cooldown Toggle]\nOff: Enable queue debounce. When the biome changes rapidly,\n    only the first two biomes are shown until you stay in one\n    biome for over three seconds, then the final biome appears.\nOn: Disable queue debounce. While the display cooldown is active,\n    the display animation will not play.\n★ Cooldown starts after the animation finishes.\n\n[Image Limits]\nFile size: default up to 10 MB (adjust maxLocalImageMb in client-limits.json)\nResolution: default up to 4096x4096 (adjust maxLocalImagePixels in client-limits.json)\nSupported format: PNG only (JPG not supported)\nCache count: up to 50 images\n\n[Three-Stage Switching]\nClick the Fade In / Display / Fade Out buttons to switch the preview HUD stage.\nThe preview HUD changes to the current stage's effect,\nmaking it easy to adjust each stage's parameters.\n\n[Preview Animation]\nPlays a full background display animation preview\nso you can see parameter adjustments in real time.\n\n[Persistent Display]\nWhen the opacity of all three stages is set to 100%,\nthe background stays on screen permanently\nand no three-stage animation plays.",
+
+  "better-biome-display.font.default": "Default"
+}

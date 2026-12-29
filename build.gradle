@@ -1,0 +1,34 @@
+plugins {
+    id 'fabric-loom' version '1.15-SNAPSHOT' apply false
+    id 'java-library'
+}
+
+allprojects {
+    group = project.maven_group
+    version = project.mod_version
+}
+
+subprojects {
+    apply plugin: 'java-library'
+
+    // 所有子模块默认使用 Java 17 toolchain；
+    // 1.21.x 模块会在各自的 build.gradle 中覆盖为 Java 21。
+    java {
+        toolchain {
+            languageVersion = JavaLanguageVersion.of(17)
+        }
+    }
+
+    repositories {
+        mavenCentral()
+        maven {
+            name = 'Fabric'
+            url = 'https://maven.fabricmc.net/'
+        }
+    }
+}
+
+// 根项目不需要构建 jar
+tasks.named('jar', Jar) {
+    enabled = false
+}

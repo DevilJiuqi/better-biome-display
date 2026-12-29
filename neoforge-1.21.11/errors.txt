@@ -1,0 +1,101 @@
+﻿D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:21: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\ScrollableDropdownWidget.java:7: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BiomeSettingsScreen.java:23: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\DspClientMod.java:9: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\EmptySettingsScreen.java:13: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\font\FontData.java:3: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\font\GlyphAtlas.java:6: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\font\FontData.java:170: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\font\FontData.java:174: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\font\GlyphAtlas.java:19: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\font\GlyphAtlas.java:23: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\font\GlyphAtlas.java:33: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\font\GlyphAtlas.java:192: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\font\GlyphAtlas.java:196: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\font\FontLoader.java:6: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\font\FontLoader.java:30: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\font\FontLoader.java:34: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\font\FontRenderer.java:5: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\font\FontRenderer.java:118: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\HudRenderer.java:14: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\HudRenderer.java:92: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\HudRenderer.java:1461: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\HudRenderer.java:2164: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\HudRenderer.java:2214: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\SoundSettingsScreen.java:22: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\EventHandler.java:8: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\EventHandler.java:13: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\EventHandler.java:25: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\EventHandler.java:32: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\EventHandler.java:44: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1447: 错误: 方法不会覆盖或实现超类型的方法
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1464: 错误: 无法将类 AbstractSliderButton中的方法 keyPressed应用到给定类型;
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:884: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1117: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1138: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1139: 错误: 不兼容的类型: int无法转换为Matrix3x2f
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1140: 错误: 不兼容的类型: int无法转换为Matrix3x2f
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1141: 错误: 不兼容的类型: int无法转换为Matrix3x2f
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1154: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1157: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1159: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1271: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1272: 错误: 不兼容的类型: int无法转换为Matrix3x2f
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1273: 错误: 不兼容的类型: int无法转换为Matrix3x2f
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1274: 错误: 不兼容的类型: int无法转换为Matrix3x2f
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1278: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1279: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1284: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1287: 错误: 不兼容的类型: int无法转换为Matrix3x2f
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1289: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1290: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1296: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1299: 错误: 不兼容的类型: int无法转换为Matrix3x2f
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1301: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1302: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1306: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1307: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1309: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1310: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1324: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1326: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1342: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1344: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1379: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1379: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1389: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1389: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1595: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1610: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1623: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BackgroundSettingsScreen.java:1631: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\ScrollableDropdownWidget.java:128: 错误: 方法不会覆盖或实现超类型的方法
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\ScrollableDropdownWidget.java:193: 错误: 无法将类 AbstractWidget中的方法 mouseClicked应用到给定类型;
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\ScrollableDropdownWidget.java:197: 错误: 方法不会覆盖或实现超类型的方法
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\ScrollableDropdownWidget.java:205: 错误: 无法将类 AbstractWidget中的方法 mouseDragged应用到给定类型;
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\ScrollableDropdownWidget.java:208: 错误: 方法不会覆盖或实现超类型的方法
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\ScrollableDropdownWidget.java:211: 错误: 无法将类 AbstractWidget中的方法 mouseReleased应用到给定类型;
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\ScrollableDropdownWidget.java:268: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\ScrollableDropdownWidget.java:271: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\ScrollableDropdownWidget.java:339: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\ScrollableDropdownWidget.java:377: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\ScrollableDropdownWidget.java:406: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\ScrollableDropdownWidget.java:416: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\ScrollableDropdownWidget.java:421: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\ScrollableDropdownWidget.java:23: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BiomeSettingsScreen.java:390: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BiomeSettingsScreen.java:391: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BiomeSettingsScreen.java:392: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BiomeSettingsScreen.java:2134: 错误: 方法不会覆盖或实现超类型的方法
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BiomeSettingsScreen.java:2153: 错误: 无法将类 AbstractSliderButton中的方法 keyPressed应用到给定类型;
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BiomeSettingsScreen.java:630: 错误: 方法不会覆盖或实现超类型的方法
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BiomeSettingsScreen.java:632: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BiomeSettingsScreen.java:638: 错误: 无法将类 EditBox中的方法 keyPressed应用到给定类型;
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BiomeSettingsScreen.java:648: 错误: 方法不会覆盖或实现超类型的方法
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BiomeSettingsScreen.java:650: 错误: 无法将类 AbstractWidget中的方法 mouseClicked应用到给定类型;
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BiomeSettingsScreen.java:1299: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BiomeSettingsScreen.java:1593: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BiomeSettingsScreen.java:1608: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BiomeSettingsScreen.java:1621: 错误: 找不到符号
+D:\下载\dark-souls-style-patch-template-1.21.11\neoforge-1.21.11\src\main\java\com\example\darksoulsstylepatch\client\BiomeSettingsScreen.java:1629: 错误: 找不到符号
+100 个错误

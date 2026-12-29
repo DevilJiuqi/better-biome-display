@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "better-biome-display-domain:item/domain_tome"
+  }
+}

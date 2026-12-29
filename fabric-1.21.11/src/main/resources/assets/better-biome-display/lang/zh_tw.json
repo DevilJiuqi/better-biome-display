@@ -1,0 +1,97 @@
+{
+  "mod.better_biome_display.displayName": "更好的自訂生態域顯示",
+  "mod.better_biome_display.description": "靈感源自《黑暗靈魂》的切換區域設計，支援自訂生態域/維度資訊顯示，以及自訂音效和背景效果。",
+
+  "key.better-biome-display.open_settings": "開啟生態域顯示設定",
+
+  "better-biome-display.module.biome": "字型",
+  "better-biome-display.module.background": "背景",
+  "better-biome-display.module.sound": "音效",
+  "better-biome-display.unknown_biome": "未知生態域",
+  "better-biome-display.unknown_dimension": "未知維度",
+  "better-biome-display.dimension.overworld": "主世界",
+  "better-biome-display.dimension.the_nether": "地獄",
+  "better-biome-display.dimension.the_end": "終界",
+
+  "better-biome-display.title.biome": "字型顯示設定",
+  "better-biome-display.title.background": "背景顯示設定",
+  "better-biome-display.title.sound": "音效顯示設定",
+
+  "better-biome-display.button.add": "新增",
+  "better-biome-display.button.delete": "刪除",
+  "better-biome-display.button.cancel": "取消",
+  "better-biome-display.button.confirm": "確認",
+  "better-biome-display.hide_hud": "隱藏介面",
+  "better-biome-display.show_hud": "顯示介面",
+  "better-biome-display.preview_animation": "預覽動畫",
+  "better-biome-display.preview_sound": "預覽音效和動畫",
+  "better-biome-display.on": "開",
+  "better-biome-display.off": "關",
+  "better-biome-display.yes": "是",
+  "better-biome-display.no": "否",
+
+  "better-biome-display.pos.x": "X軸位置: %s",
+  "better-biome-display.pos.y": "Y軸位置: %s",
+  "better-biome-display.display_delay": "顯示延遲: %s秒",
+  "better-biome-display.display_cooldown": "顯示冷卻: %s秒",
+  "better-biome-display.volume": "音量大小: %s%%",
+  "better-biome-display.sound_delay": "播放延遲: %s秒",
+  "better-biome-display.sound_cooldown": "播放冷卻:",
+  "better-biome-display.font_size": "字號大小:",
+  "better-biome-display.font_resolution": "字型清晰度: %s",
+  "better-biome-display.shadow_toggle": "陰影開關: %s",
+  "better-biome-display.soft_shadow": "柔和陰影: %s",
+  "better-biome-display.shadow_x": "陰影X軸: %s",
+  "better-biome-display.shadow_y": "陰影Y軸: %s",
+  "better-biome-display.outline_width": "描邊厚度: %spx",
+
+  "better-biome-display.stage.fadein": "淡入",
+  "better-biome-display.stage.stay": "顯示",
+  "better-biome-display.stage.fadeout": "淡出",
+
+  "better-biome-display.align.left": "靠左對齊",
+  "better-biome-display.align.center": "置中",
+  "better-biome-display.align.right": "靠右對齊",
+
+  "better-biome-display.f1_hide": "F1隱藏",
+  "better-biome-display.f1_show": "F1顯示",
+
+  "better-biome-display.preset": "預設:",
+  "better-biome-display.select_preset": "選擇預設",
+  "better-biome-display.open_folder": "開啟資料夾",
+  "better-biome-display.save_preset": "儲存預設",
+  "better-biome-display.export_preset": "匯出預設",
+  "better-biome-display.import_preset": "匯入預設",
+  "better-biome-display.overwrite_preset": "覆寫預設",
+  "better-biome-display.sound": "音效:",
+  "better-biome-display.local_font_too_large": "無法使用字型「%s」：檔案大小 %s MB 超過本地上限 %s MB，將回退為預設字型（可在 config/better-biome-display/client-limits.json 中調整 maxLocalFileMb）",
+  "better-biome-display.local_sound_too_large": "無法使用音效「%s」：檔案大小 %s MB 超過本地上限 %s MB，將不會播放（可在 config/better-biome-display/client-limits.json 中調整 maxLocalFileMb）",
+  "better-biome-display.local_image_too_large": "無法使用圖片「%s」：檔案大小 %s MB 超過本地上限 %s MB，將不會顯示（可在 config/better-biome-display/client-limits.json 中調整 maxLocalImageMb）",
+  "better-biome-display.local_image_too_many_pixels": "無法使用圖片「%s」：解析度 %s×%s（%s 像素）超過本地上限 %s 像素，將不會顯示（可在 config/better-biome-display/client-limits.json 中調整 maxLocalImagePixels）",
+
+  "better-biome-display.help.sound": "=== 音效模組說明 ===\n\n【播放冷卻】\n範圍：0 ~ 18000（1單位=0.1秒）\n超出範圍會自動限制到邊界值\n★播放冷卻從音效播放結束後開始倒數計時\n\n【自訂音效】\n支援格式：僅支援OGG格式\n\n【預覽音效和動畫】\n使用目前選擇的音效播放預覽動畫",
+
+  "better-biome-display.help.biome": "=== 字型模組說明 ===\n\n【顯示冷卻開關】\n關：開啟佇列防抖，短時間內多次變更生態域\n    僅顯示前兩個生態域，直到在一個生態域停留超過\n    三秒，才會顯示最終生態域\n開：關閉佇列防抖，開啟顯示冷卻倒數計時期間\n    不播放顯示動畫\n★顯示冷卻從動畫結束後開始倒數計時\n\n【字號大小】\n範圍：0 ~ 1000\n超出範圍會自動限制到邊界值\n\n【字型清晰度】\n影響自訂字型的渲染清晰度\n數值越大越清晰，但會消耗更多效能\n預設字型(Unifont)不受此設定影響\n\n【描邊厚度】\n為文字加入輪廓描邊效果\n★預設字型(Unifont)不支援描邊效果\n僅自訂字型可使用此功能\n\n【F1顯示隱藏】\n隱藏：按F1隱藏HUD時，本模組的HUD一同隱藏\n顯示：按F1隱藏HUD時，本模組的HUD仍顯示\n\n【自訂字型】\n支援格式：TTF、OTF\n\n【三階段切換】\n點擊淡入/顯示/淡出按鈕可切換預覽HUD的階段\n預覽HUD會變為目前階段的顯示效果\n便於單獨調整每個階段的參數\n\n【預覽動畫】\n播放完整的HUD顯示動畫預覽\n便於即時檢視參數調整效果\n\n【常駐顯示】\n淡入/顯示/淡出三個階段的透明度\n全部設為100%時，HUD將常駐顯示\n不再播放三階段動畫\n生態域/維度變更時僅更新文字內容\n★生態域常駐時不播放生態域音效\n★維度常駐時每次變更維度播放一次音效",
+
+  "better-biome-display.help.module": "=== 參數切換表說明 ===\n\n【生態域】\n影響所有生態域的顯示參數\n生態域變更時觸發顯示動畫\n\n【總維度】\n影響所有未自訂的維度\n維度變更時觸發顯示動畫\n\n【自訂維度】\n★標記的維度為已自訂\n獨立設定該維度的顯示參數\n不影響其他維度和總維度設定\n\n【新增/刪除按鈕】\n新增：為選中的維度建立獨立設定\n刪除：移除自訂設定，恢復使用總維度參數\n\n【切換規則】\n生態域與維度參數完全獨立\n修改生態域參數不會影響維度\n修改總維度不會影響已自訂維度",
+
+  "better-biome-display.help.preset": "=== 預設系統說明 ===\n\n【預設管理】\n選擇預設：載入儲存的設定參數\n儲存預設：將目前參數儲存為新預設\n          儲存後自動開啟資料夾\n覆寫預設：將目前參數覆寫到選中的預設\n          需要先選擇預設再修改參數才能正確覆寫\n開啟資料夾：開啟預設檔案所在目錄\n★修改預設名稱：直接修改資料夾中的檔案名稱即可\n\n【匯出預設】\n匯出目前設定為ZIP封裝檔案\n包含完整參數和所有自訂資源\n匯出後自動開啟資料夾\n\n【匯入預設】\n1. 點擊匯入預設按鈕\n2. 如未偵測到ZIP檔案，自動開啟資料夾\n3. 將ZIP檔案放入資料夾後需再次點擊\n   匯入預設按鈕才能開始匯入\n4. 一次最多匯入5個預設\n5. 超過5個需要匯入成功後再次點擊\n   匯入預設按鈕繼續匯入\n6. 匯入成功後自動刪除ZIP檔案\n7. 路徑有同名圖片或音效會自動重新命名\n   並同步修改預設檔案內的參考路徑\n\n【雜湊去重】\n匯入時自動識別內容相同的檔案\n即使檔名不同也只保留一份\n後續匯入的預設參考已保留的檔案\n保留最先匯入的那個檔名\n\n【提示】\n同名字型檔案不會重複複製，直接跳過",
+
+  "better-biome-display.option.biome": "生態域",
+  "better-biome-display.option.overall_dimension": "總維度",
+  "better-biome-display.opacity": "不透明度: %s%%",
+  "better-biome-display.image": "圖片:",
+  "better-biome-display.font": "字型:",
+  "better-biome-display.stage.time": "階段時間: %s秒",
+  "better-biome-display.stage.duration": "持續時間: %s秒",
+  "better-biome-display.stage.offset_x": "階段X軸偏移: %s",
+  "better-biome-display.stage.offset_y": "階段Y軸偏移: %s",
+  "better-biome-display.stage.scale_x": "階段X軸縮放: %s%%",
+  "better-biome-display.stage.scale_y": "階段Y軸縮放: %s%%",
+  "better-biome-display.color.red": "紅色: %s",
+  "better-biome-display.color.green": "綠色: %s",
+  "better-biome-display.color.blue": "藍色: %s",
+  "better-biome-display.help.background": "=== 背景模組說明 ===\n\n【顯示冷卻開關】\n關：開啟佇列防抖，短時間內多次變更生態域\n    僅顯示前兩個生態域，直到在一個生態域停留超過\n    三秒，才會顯示最終生態域\n開：關閉佇列防抖，開啟顯示冷卻倒數計時期間\n    不播放顯示動畫\n★顯示冷卻從動畫結束後開始倒數計時\n\n【圖片限制】\n檔案大小：預設最大10MB（可在 client-limits.json 調整 maxLocalImageMb）\n解析度：預設最大4096×4096（可在 client-limits.json 調整 maxLocalImagePixels）\n支援格式：僅支援PNG（不支援JPG）\n快取數量：最多50張\n\n【三階段切換】\n點擊淡入/顯示/淡出按鈕可切換預覽HUD的階段\n預覽HUD會變為目前階段的顯示效果\n便於單獨調整每個階段的參數\n\n【預覽動畫】\n播放完整的背景顯示動畫預覽\n便於即時檢視參數調整效果\n\n【常駐顯示】\n淡入/顯示/淡出三個階段的透明度\n全部設為100%時，背景將常駐顯示\n不再播放三階段動畫",
+
+  "better-biome-display.font.default": "預設"
+}

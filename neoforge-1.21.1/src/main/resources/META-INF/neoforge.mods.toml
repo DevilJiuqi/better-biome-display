@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="PolyForm Noncommercial License 1.0.0"
+issueTrackerURL=""
+
+[[mods]]
+modId="better_biome_display"
+version="1.0.0"
+displayName="mod.better_biome_display.displayName"
+authors="DevilJiuqi"
+logoFile="assets/better-biome-display/icon.png"
+description='''mod.better_biome_display.description'''
+
+[[dependencies.better_biome_display]]
+modId="neoforge"
+mandatory=true
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.better_biome_display]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"

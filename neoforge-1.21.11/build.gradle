@@ -1,0 +1,93 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '1.0.24'
+    id 'maven-publish'
+}
+
+version = '1.0.0'
+group = 'com.example.darksoulsstylepatch'
+
+base {
+    archivesName = 'better-biome-display-neoforge-1.21.11'
+}
+
+java {
+    // NeoForge 1.21.x 需要 Java 21
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+neoForge {
+    version = '21.11.45'
+
+    // 覆盖 neoform-runtime 到更新的版本，避免 ModDevGradle 默认的 1.0.5 无法处理
+    // MC 1.21.11 的 jar（"STORED entry missing size" 错误）
+    neoFormRuntime {
+        version = '1.0.44'
+    }
+
+    runs {
+        client {
+            client()
+            ideName = 'Client'
+        }
+        server {
+            server()
+            ideName = 'Server'
+            programArguments.addAll '--nogui'
+        }
+    }
+
+    mods {
+        better_biome_display {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+repositories {
+    // 国内可访问的 NeoForge CDN 镜像，优先使用，避免 maven.neoforged.net 被阻断导致的超时
+    maven {
+        name = 'NeoForgeCDN'
+        url = 'https://neoforged.forgecdn.net/releases/'
+    }
+    maven {
+        url = 'https://libraries.minecraft.net/'
+    }
+    mavenCentral()
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('META-INF/neoforge.mods.toml') {
+        expand 'version': inputs.properties.version
+    }
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.encoding = 'UTF-8'
+    it.options.release = 21
+}
+
+jar {
+    manifest {
+        attributes([
+            "Specification-Title"     : "better_biome_display",
+            "Specification-Vendor"    : "DevilJiuqi",
+            "Specification-Version"   : "1",
+            "Implementation-Title"    : project.name,
+            "Implementation-Version"  : project.jar.archiveVersion,
+            "Implementation-Vendor"   : "DevilJiuqi",
+            "Implementation-Timestamp": new Date().format("yyyy-MM-dd'T'HH:mm:ssZ")
+        ])
+    }
+    from("${projectDir}/../LICENSE")
+}
+
+// 说明：
+// FontChar/DataTypes/FolderOpener 这三个纯 Java 类已直接从源码复制到本项目的
+// src/main/java 目录（与 Forge 1.20.1 版保持一致），无需再从 :common 引入。
