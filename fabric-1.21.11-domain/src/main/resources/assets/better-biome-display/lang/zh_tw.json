@@ -1,6 +1,6 @@
 {
   "mod.better_biome_display.displayName": "更好的自訂生態域顯示",
-  "mod.better_biome_display.description": "靈感源自《黑暗靈魂》的切換區域設計，支援自訂生態域/維度資訊顯示，以及自訂音效和背景效果。",
+  "mod.better_biome_display.description": "靈感源自《黑暗靈魂》的切換區域設計，支援自訂生態域/維度資訊顯示，以及自訂音效和背景效果。 原始碼：https://github.com/DevilJiuqi/better-biome-display",
 
   "key.better-biome-display.open_settings": "開啟生態域顯示設定",
 

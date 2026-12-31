@@ -1,6 +1,6 @@
 {
   "mod.better_biome_display.displayName": "更好的自定义群系显示",
-  "mod.better_biome_display.description": "灵感源自《黑暗之魂》的切换区域设计，支持自定义群系/维度信息显示，以及自定义音效和背景效果。",
+  "mod.better_biome_display.description": "灵感源自《黑暗之魂》的切换区域设计，支持自定义群系/维度信息显示，以及自定义音效和背景效果。 源码：https://github.com/DevilJiuqi/better-biome-display",
 
   "key.better-biome-display.open_settings": "打开群系显示设置",
 

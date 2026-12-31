@@ -1,6 +1,6 @@
 {
   "mod.better_biome_display.displayName": "Better Biome Display",
-  "mod.better_biome_display.description": "Inspired by the region-switching design of Dark Souls, it lets you customize the display of biome/dimension info and play custom sound/background effects.",
+  "mod.better_biome_display.description": "Inspired by the region-switching design of Dark Souls, it lets you customize the display of biome/dimension info and play custom sound/background effects. Source: https://github.com/DevilJiuqi/better-biome-display",
 
   "key.better-biome-display.open_settings": "Open Biome Display Settings",
 

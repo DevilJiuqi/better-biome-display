@@ -3,7 +3,7 @@
 	"id": "better-biome-display-domain",
 	"version": "${version}",
 	"name": "更好的自定义群系显示（领域版）",
-	"description": "灵感源自《黑暗之魂》的切换区域设计。新领域系统版本。",
+	"description": "灵感源自《黑暗之魂》的切换区域设计。新领域系统版本。\n源码：https://github.com/DevilJiuqi/better-biome-display",
 	"authors": ["DevilJiuqi"],
 	"license": "PolyForm Noncommercial License 1.0.0",
 	"icon": "assets/better-biome-display/icon.png",
