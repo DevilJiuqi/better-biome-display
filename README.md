@@ -3,6 +3,8 @@
 灵感源自《黑暗之魂》系列的切换区域设计：自定义群系/维度信息的文字显示，以及自定义音效和背景效果的 HUD 模组。
 支持 Fabric / Forge / NeoForge 多个版本，并额外提供带「领域系统」的领域版。
 
+**源码仓库**：[DevilJiuqi/better-biome-display](https://github.com/DevilJiuqi/better-biome-display)
+
 > **非官方声明**：本模组为非官方同人作品，与 Mojang Studios、FromSoftware、Bandai Namco 均无任何关联。
 > 文中的名称仅用于说明灵感来源。
 

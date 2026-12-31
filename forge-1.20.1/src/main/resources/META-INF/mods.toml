@@ -1,7 +1,7 @@
 modLoader="javafml"
 loaderVersion="[47,)"
 license="PolyForm Noncommercial License 1.0.0"
-issueTrackerURL=""
+issueTrackerURL="https://github.com/DevilJiuqi/better-biome-display/issues"
 
 [[mods]]
 modId="better_biome_display"
@@ -9,6 +9,7 @@ version="1.0.0"
 displayName="mod.better_biome_display.displayName"
 authors="DevilJiuqi"
 logoFile="assets/better-biome-display/icon.png"
+displayURL="https://github.com/DevilJiuqi/better-biome-display"
 description='''mod.better_biome_display.description'''
 
 [[dependencies.better_biome_display]]
