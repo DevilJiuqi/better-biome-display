@@ -33,6 +33,7 @@ public class PresetNamingScreen extends Screen {
 
     @Override
     protected void init() {
+        HudRenderer.isInSettingsScreen = true;
         int centerX = this.width / 2;
         int centerY = this.height / 2;
 
@@ -100,5 +101,10 @@ public class PresetNamingScreen extends Screen {
     @Override
     public boolean shouldPause() {
         return false;
+    }
+    @Override
+    public void removed() {
+        super.removed();
+        HudRenderer.isInSettingsScreen = false;
     }
 }

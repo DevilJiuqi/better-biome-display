@@ -23,6 +23,7 @@ public class PresetConfirmScreen extends Screen {
 
     @Override
     protected void init() {
+        HudRenderer.isInSettingsScreen = true;
         int centerX = this.width / 2;
         int centerY = this.height / 2;
 
@@ -58,5 +59,10 @@ public class PresetConfirmScreen extends Screen {
                 y += this.font.lineHeight;
             }
         }
+    }
+    @Override
+    public void removed() {
+        super.removed();
+        HudRenderer.isInSettingsScreen = false;
     }
 }

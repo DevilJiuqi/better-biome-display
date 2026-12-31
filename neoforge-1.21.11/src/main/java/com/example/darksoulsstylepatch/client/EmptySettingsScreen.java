@@ -56,6 +56,8 @@ public class EmptySettingsScreen extends Screen {
 
     @Override
     protected void init() {
+        // 设置界面/切换模块时保持隐藏标记：旧界面 removed() 会清 false，新界面 init() 必须重新置 true
+        HudRenderer.isInSettingsScreen = true;
         super.init();
         screenCenterX = this.width / 2;
         screenCenterY = this.height / 2;
