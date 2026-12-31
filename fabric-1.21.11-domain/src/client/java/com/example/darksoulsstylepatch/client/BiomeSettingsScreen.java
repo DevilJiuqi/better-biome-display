@@ -1673,11 +1673,11 @@ public class BiomeSettingsScreen extends Screen {
             CyclingButtonWidget<Boolean> f1Toggle = CyclingButtonWidget.onOffBuilder(ModConfig.hideHudOnF1)
                     .build(startX, f1Y, WIDGET_WIDTH, WIDGET_HEIGHT, Text.literal(""), (btn, value) -> {
                         ModConfig.hideHudOnF1 = value;
-                        btn.setMessage(Text.literal(value ? "F1隐藏" : "F1显示"));
+                        btn.setMessage(Text.translatable(value ? "better-biome-display.f1_hide" : "better-biome-display.f1_show"));
                         isPreviewHudVisible = true;
                         ModConfig.syncToGlobal();
                     });
-            f1Toggle.setMessage(Text.literal(ModConfig.hideHudOnF1 ? "F1隐藏" : "F1显示"));
+            f1Toggle.setMessage(Text.translatable(ModConfig.hideHudOnF1 ? "better-biome-display.f1_hide" : "better-biome-display.f1_show"));
             addDrawableChild(f1Toggle);
             allWidgets.add(f1Toggle);
         }

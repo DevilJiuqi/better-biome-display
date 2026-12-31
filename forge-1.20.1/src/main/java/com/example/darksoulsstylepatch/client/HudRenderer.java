@@ -1653,6 +1653,7 @@ public class HudRenderer {
     private static void renderBackgroundLayer(GuiGraphics context, int screenCenterX, int screenCenterY, boolean isDimension) {
         if (isDimension) {
             if (isDimensionBackgroundConstant()) {
+                dimensionBackgroundConstantActive = true; // 常显配置存在即自动激活，设置界面重置后也能立即恢复
                 dimensionBackgroundQueue.clear();
                 dimensionBackgroundFinalHudEntry = null;
                 dimensionBackgroundHasFinalHudWaiting = false;
@@ -1724,6 +1725,7 @@ public class HudRenderer {
             }
         } else {
             if (isBiomeBackgroundConstant()) {
+                biomeBackgroundConstantActive = true; // 常显配置存在即自动激活，设置界面重置后也能立即恢复
                 biomeBackgroundQueue.clear();
                 biomeBackgroundFinalHudEntry = null;
                 biomeBackgroundHasFinalHudWaiting = false;
