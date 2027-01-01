@@ -93,5 +93,14 @@
   "better-biome-display.color.blue": "Blue: %s",
   "better-biome-display.help.background": "=== Background Module Help ===\n\n[Cooldown Toggle]\nOff: Enable queue debounce. When the biome changes rapidly,\n    only the first two biomes are shown until you stay in one\n    biome for over three seconds, then the final biome appears.\nOn: Disable queue debounce. While the display cooldown is active,\n    the display animation will not play.\n★ Cooldown starts after the animation finishes.\n\n[Image Limits]\nFile size: default up to 10 MB (adjust maxLocalImageMb in client-limits.json)\nResolution: default up to 4096x4096 (adjust maxLocalImagePixels in client-limits.json)\nSupported format: PNG only (JPG not supported)\nCache count: up to 50 images\n\n[Three-Stage Switching]\nClick the Fade In / Display / Fade Out buttons to switch the preview HUD stage.\nThe preview HUD changes to the current stage's effect,\nmaking it easy to adjust each stage's parameters.\n\n[Preview Animation]\nPlays a full background display animation preview\nso you can see parameter adjustments in real time.\n\n[Persistent Display]\nWhen the opacity of all three stages is set to 100%,\nthe background stays on screen permanently\nand no three-stage animation plays.",
 
-  "better-biome-display.font.default": "Default"
+  "better-biome-display.font.default": "Default",
+  "better-biome-display.rename_preset": "Rename",
+  "better-biome-display.preset.need_select": "Select a preset in the preset dropdown first",
+  "better-biome-display.preset.name_field": "Preset Name",
+  "better-biome-display.preset.name_empty": "Name cannot be empty",
+  "better-biome-display.preset.name_invalid": "Name contains characters that are not allowed (cannot contain \\ / : * ? \" < > | or control characters)",
+  "better-biome-display.preset.naming.confirm": "Confirm",
+  "better-biome-display.preset.naming.cancel": "Cancel",
+  "better-biome-display.preset.overwrite_message": "Overwrite preset \"%s\" with the current parameters?\nThe original preset will be replaced and cannot be recovered.",
+  "better-biome-display.preset.cannot_overwrite_global": "Cannot overwrite global preset: in domain mode only domain presets (names ending with (Domain) or starting with Domain Preset) can be overwritten"
 }

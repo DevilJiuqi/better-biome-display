@@ -93,5 +93,14 @@
   "better-biome-display.color.blue": "蓝色: %s",
   "better-biome-display.help.background": "=== 背景模块说明 ===\n\n【显示冷却开关】\n关：开启队列防抖，短时间内多次变更群系\n    仅显示前两个群系，直到在一个群系停留超过\n    三秒，才会显示最终群系\n开：关闭队列防抖，开启显示冷却倒计时期间\n    不播放显示动画\n★显示冷却从动画结束后开始倒计时\n\n【图片限制】\n文件大小：默认最大10MB（可在 client-limits.json 调整 maxLocalImageMb）\n分辨率：默认最大4096×4096（可在 client-limits.json 调整 maxLocalImagePixels）\n支持格式：仅支持PNG（不支持JPG）\n缓存数量：最多50张\n\n【三阶段切换】\n点击淡入/显示/淡出按钮可切换预览HUD的阶段\n预览HUD会变为当前阶段的显示效果\n便于单独调整每个阶段的参数\n\n【预览动画】\n播放完整的背景显示动画预览\n便于实时查看参数调整效果\n\n【常驻显示】\n淡入/显示/淡出三个阶段的透明度\n全部设为100%时，背景将常驻显示\n不再播放三阶段动画",
 
-  "better-biome-display.font.default": "默认"
+  "better-biome-display.font.default": "默认",
+  "better-biome-display.rename_preset": "重命名",
+  "better-biome-display.preset.need_select": "请先在预设下拉框中选中一个预设",
+  "better-biome-display.preset.name_field": "预设名称",
+  "better-biome-display.preset.name_empty": "名称不能为空",
+  "better-biome-display.preset.name_invalid": "名称含不允许的字符（不能包含 \\ / : * ? \" < > | 或控制字符）",
+  "better-biome-display.preset.naming.confirm": "确认",
+  "better-biome-display.preset.naming.cancel": "取消",
+  "better-biome-display.preset.overwrite_message": "确认用当前参数覆盖预设「%s」吗？\n覆盖后原预设将被替换，不可恢复。",
+  "better-biome-display.preset.cannot_overwrite_global": "无法覆盖全局预设：领域模式下只能覆盖领域预设（名字带（领域）后缀或以领域预设开头）"
 }

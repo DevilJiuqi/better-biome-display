@@ -101,5 +101,6 @@
   "better-biome-display.color.blue": "藍色: %s",
   "better-biome-display.help.background": "=== 背景模組說明 ===\n\n【顯示冷卻開關】\n關：開啟佇列防抖，短時間內多次變更生態域\n    僅顯示前兩個生態域，直到在一個生態域停留超過\n    三秒，才會顯示最終生態域\n開：關閉佇列防抖，開啟顯示冷卻倒數計時期間\n    不播放顯示動畫\n★顯示冷卻從動畫結束後開始倒數計時\n\n【圖片限制】\n檔案大小：預設最大10MB（可在 client-limits.json 調整 maxLocalImageMb）\n解析度：預設最大4096×4096（可在 client-limits.json 調整 maxLocalImagePixels）\n支援格式：僅支援PNG（不支援JPG）\n快取數量：最多50張\n\n【三階段切換】\n點擊淡入/顯示/淡出按鈕可切換預覽HUD的階段\n預覽HUD會變為目前階段的顯示效果\n便於單獨調整每個階段的參數\n\n【預覽動畫】\n播放完整的背景顯示動畫預覽\n便於即時檢視參數調整效果\n\n【常駐顯示】\n淡入/顯示/淡出三個階段的透明度\n全部設為100%時，背景將常駐顯示\n不再播放三階段動畫",
 
-  "better-biome-display.font.default": "預設"
+  "better-biome-display.font.default": "預設",
+  "better-biome-display.preset.cannot_overwrite_global": "無法覆寫全域預設：領域模式下只能覆寫領域預設（名稱帶（領域）後綴或以領域預設開頭）"
 }
